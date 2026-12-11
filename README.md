@@ -1,21 +1,21 @@
-# Hi, I'm Moustafa Maher 👋
+# Hi, I'm Moustafa Maher 
 
 **Full Stack Software Engineer | Data Scientist & AI Engineer**  
-📍 Cairo, Egypt • 💼 Data Scientist & Full Stack Developer @ **PAFT** • 🎓 B.Sc. Data Science & ML @ **HITU**
+📍 Cairo, Egypt •  Data Scientist & Full Stack Developer @ **PAFT** •  B.Sc. Data Science & ML @ **HITU**
 
 I architect and ship production-grade **enterprise web platforms**, **cross-platform mobile apps**, **BI analytics dashboards**, and **autonomous AI agents**—bridging scalable software engineering with applied data science.
 
 ---
 
-### 🚀 What I'm Working On
-- 🏭 **Enterprise Systems & Predictive Analytics @ PAFT** — Building internal systems in **React.js** & **ASP.NET MVC (C#)** alongside **Python** ML models and **Power BI** KPI dashboards to optimize manufacturing operations.
-- 📚 **TheNurdz EdTech Ecosystem** — Multi-portal **.NET 10 / Blazor Server** platform + **Flutter 3** mobile client (`Riverpod`, `Drift/SQLite`, `SignalR`, `PostgreSQL`, `Docker`) with **AI Auto-Correction**.
-- 🤖 **Autonomous AI & SaaS** — Text-to-SQL AI Agents, multi-tenant **FastAPI + PostgreSQL** backends, and containerized **Docker** deployments.
-- 🧑‍🏫 **Technical Trainer @ Mind Way Academy** — Mentoring learners in **SQL, Python, Power BI, Java SE**, and **Web Development**.
+###  What I'm Working On
+-  **Enterprise Systems & Predictive Analytics @ PAFT** — Building internal systems in **React.js** & **ASP.NET MVC (C#)** alongside **Python** ML models and **Power BI** KPI dashboards to optimize manufacturing operations.
+-  **TheNurdz EdTech Ecosystem** — Multi-portal **.NET 10 / Blazor Server** platform + **Flutter 3** mobile client (`Riverpod`, `Drift/SQLite`, `SignalR`, `PostgreSQL`, `Docker`) with **AI Auto-Correction**.
+-  **Autonomous AI & SaaS** — Text-to-SQL AI Agents, multi-tenant **FastAPI + PostgreSQL** backends, and containerized **Docker** deployments.
+-  **Technical Trainer @ Mind Way Academy** — Mentoring learners in **SQL, Python, Power BI, Java SE**, and **Web Development**.
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Languages**  
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
@@ -45,7 +45,7 @@ I architect and ship production-grade **enterprise web platforms**, **cross-plat
 
 ---
 
-### ⭐ Featured Public Projects
+###  Featured Public Projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
